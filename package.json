@@ -1,0 +1,1 @@
+{"description":"DIY Baccarat Rouge 540 inspired-by home recipe; writes the recipe to /output/entry.txt","license":"MIT","main":"main.ts","name":"baccarat-rouge-540-home-recipe","scripts":{"start":"node main.ts"},"type":"module","version":"2.0.0"}
